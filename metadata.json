@@ -1,0 +1,8 @@
+{
+  "name": "ACE Module Compiler",
+  "description": "Workspace automation tool for compiling research modules into educational lessons and interactive React components.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
